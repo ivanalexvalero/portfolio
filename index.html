@@ -1,77 +1,296 @@
-<!DOCTYPE html>
-<html lang="es">
+<!doctype html>
+<html lang="es-AR">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Iván Valero — Desarrollador</title>
-  <meta name="description" content="Construyo software para pymes: CotizaTaller, Pago de Nómina y GastroPro." />
-  <link rel="stylesheet" href="styles.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Iván Valero | Software para pymes</title>
+  <meta name="description" content="Iván Valero, desarrollador full-stack. Construyo software para pymes: CotizaTaller, Pago de Nómina y GastroPro.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f4f5f8" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0a0b0e" media="(prefers-color-scheme: dark)">
+  <meta property="og:title" content="Iván Valero | Software para pymes">
+  <meta property="og:description" content="Productos completos, de la base de datos al deploy.">
+  <meta property="og:image" content="assets/cotizataller/inicio.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap">
+  <link rel="preload" as="image" href="assets/cotizataller/inicio.webp" fetchpriority="high">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js')</script>
+  <script src="main.js" defer></script>
 </head>
 <body>
-  <header class="site-header">
-    <div class="wrap">
-      <h1>Iván Valero</h1>
-      <p class="tagline">Construyo software para pymes</p>
-      <p class="role">Desarrollador full-stack</p>
-      <nav class="links">
-        <a href="https://github.com/ivanalexvalero" target="_blank" rel="noopener">GitHub</a>
-        <a href="mailto:ivanvalero1985@gmail.com">Contacto</a>
-      </nav>
-    </div>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+
+  <header class="nav-wrap">
+    <nav class="nav" aria-label="Principal">
+      <a class="nav__brand" href="#top">Iván Valero</a>
+      <ul class="nav__links">
+        <li><a href="#productos">Productos</a></li>
+        <li><a href="#como-trabajo">Cómo trabajo</a></li>
+        <li><a href="https://github.com/ivanalexvalero" rel="noopener">GitHub</a></li>
+      </ul>
+      <a class="nav__cta" href="mailto:ivanvalero1985@gmail.com">Escribime</a>
+    </nav>
   </header>
 
-  <main class="wrap">
-    <section class="grid">
-
-      <article class="card">
-        <div class="card-media">
-          <img src="assets/cotizataller/inicio.webp" alt="Pantalla de inicio de CotizaTaller con turnos del día, órdenes y presupuestos" loading="lazy" />
+  <main id="contenido">
+    <!-- HERO -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero__copy">
+        <p class="hero__who">Iván Valero <span aria-hidden="true">/</span> Desarrollador full-stack</p>
+        <h1 id="hero-title" class="hero__title">Construyo software <em>para pymes</em></h1>
+      </div>
+      <div class="hero__sub">
+        <p class="hero__lede">Productos completos, de la base de datos al deploy. Hoy: talleres mecánicos, sueldos y gastronomía.</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="mailto:ivanvalero1985@gmail.com">
+            <span>Escribime</span><span class="btn__icon" aria-hidden="true">↗</span>
+          </a>
+          <a class="btn btn--ghost" href="#productos">Ver productos</a>
         </div>
-        <div class="card-body">
-          <div class="card-top">
-            <h2>CotizaTaller</h2>
-            <span class="status status-live">En producción</span>
+      </div>
+
+      <div class="hero__stage" aria-label="Capturas de CotizaTaller en computadora y celular">
+        <figure class="device device--desktop">
+          <div class="device__shell">
+            <div class="device__core">
+              <div class="device__bar"><span>cotizataller.ivanvalero1985.workers.dev</span></div>
+              <img src="assets/cotizataller/inicio.webp" width="1600" height="1000" alt="Pantalla de inicio de CotizaTaller con presupuestos del mes, turnos y autos en taller" fetchpriority="high">
+            </div>
           </div>
-          <p>Presupuestos, agenda y gestión de clientes para talleres mecánicos.</p>
-          <a class="card-link" href="https://cotizataller.ivanvalero1985.workers.dev" target="_blank" rel="noopener">Ver sitio →</a>
+        </figure>
+        <figure class="device device--phone">
+          <div class="device__shell">
+            <div class="device__core">
+              <img src="assets/cotizataller/inicio-celular.webp" width="780" height="1200" alt="CotizaTaller en el celular: resumen del día del taller">
+            </div>
+          </div>
+        </figure>
+        <p class="hero__tag"><span class="mono">CotizaTaller</span> En producción</p>
+      </div>
+    </section>
+
+    <!-- FACTS -->
+    <section class="facts" aria-label="Datos verificables">
+      <dl class="facts__grid">
+        <div class="fact" data-reveal>
+          <dt>En producción</dt>
+          <dd><span class="fact__num">1</span> producto</dd>
+        </div>
+        <div class="fact" data-reveal>
+          <dt>En desarrollo</dt>
+          <dd><span class="fact__num">2</span> productos</dd>
+        </div>
+        <div class="fact" data-reveal>
+          <dt>Tests automatizados</dt>
+          <dd><span class="fact__num">209</span> + <span class="fact__num">72</span></dd>
+        </div>
+        <div class="fact fact--stack" data-reveal>
+          <dt>Stack</dt>
+          <dd>JavaScript, Supabase, Cloudflare, Playwright</dd>
+        </div>
+      </dl>
+    </section>
+
+    <!-- PRODUCTOS -->
+    <div id="productos" class="products">
+
+      <!-- CotizaTaller -->
+      <article class="product product--split" aria-labelledby="ct-title">
+        <div class="product__copy" data-reveal>
+          <p class="eyebrow">Productos</p>
+          <p class="status status--live">En producción</p>
+          <h2 id="ct-title" class="product__title">CotizaTaller</h2>
+          <p class="product__lede">Presupuestos, agenda, órdenes de trabajo y clientes para talleres mecánicos.</p>
+          <ul class="checks">
+            <li>El cliente aprueba el presupuesto desde el celular.</li>
+            <li>Acta de recepción firmada.</li>
+            <li>Suscripción mensual.</li>
+            <li><span class="mono">209</span> tests automatizados.</li>
+          </ul>
+          <a class="btn btn--primary" href="https://cotizataller.ivanvalero1985.workers.dev" rel="noopener">
+            <span>Abrir CotizaTaller</span><span class="btn__icon" aria-hidden="true">↗</span>
+          </a>
+        </div>
+        <div class="product__media ct-media" data-reveal>
+          <figure class="frame frame--wide">
+            <div class="frame__core">
+              <img src="assets/cotizataller/ordenes.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Listado de órdenes de trabajo en CotizaTaller">
+            </div>
+          </figure>
+          <div class="ct-media__row">
+            <figure class="frame">
+              <div class="frame__core">
+                <img src="assets/cotizataller/agenda.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Agenda de turnos del taller en CotizaTaller">
+              </div>
+            </figure>
+            <figure class="frame">
+              <div class="frame__core">
+                <img src="assets/cotizataller/clientes.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Ficha de clientes y vehículos en CotizaTaller">
+              </div>
+            </figure>
+          </div>
+          <figure class="device device--phone ct-media__phone">
+            <div class="device__shell">
+              <div class="device__core">
+                <img src="assets/cotizataller/ordenes-celular.webp" width="780" height="1200" loading="lazy" decoding="async" alt="Órdenes de trabajo de CotizaTaller en el celular">
+              </div>
+            </div>
+          </figure>
         </div>
       </article>
 
-      <article class="card">
-        <div class="card-media">
-          <img src="assets/nomina/app-liquidacion.png" alt="Pantalla de liquidación mensual de Pago de Nómina con el cierre de sueldos por colaborador" loading="lazy" />
-        </div>
-        <div class="card-body">
-          <div class="card-top">
-            <h2>Pago de Nómina</h2>
-            <span class="status status-dev">En desarrollo</span>
+      <!-- Pago de Nómina -->
+      <article class="product product--bento" aria-labelledby="pn-title">
+        <header class="bento-head" data-reveal>
+          <div>
+            <p class="status">En desarrollo</p>
+            <h2 id="pn-title" class="product__title">Pago de Nómina</h2>
           </div>
-          <p>Liquidación mensual y gestión de personal por sucursal: fichadas, novedades y sueldos con trazabilidad.</p>
-          <a class="card-link" href="https://normalizado-horas.ivanvalero1985.workers.dev" target="_blank" rel="noopener">Ver sitio →</a>
+          <div class="bento-head__text">
+            <p class="product__lede">Liquidación mensual y gestión de personal por sucursal. Importa las fichadas y detecta horas, feriados, tardanzas y ausencias.</p>
+            <a class="btn btn--primary" href="https://normalizado-horas.ivanvalero1985.workers.dev" rel="noopener">
+              <span>Abrir Pago de Nómina</span><span class="btn__icon" aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </header>
+
+        <div class="bento">
+          <figure class="frame bento__main" data-reveal>
+            <div class="frame__core">
+              <img src="assets/nomina/liquidacion.webp" width="1600" height="960" loading="lazy" decoding="async" alt="Pantalla de liquidación del período con el resumen por colaborador">
+            </div>
+          </figure>
+
+          <div class="bento__note" data-reveal>
+            <ul class="checks">
+              <li>Novedades con adjuntos.</li>
+              <li>Cálculo por colaborador.</li>
+              <li>Cierre del período con trazabilidad.</li>
+              <li><span class="mono">72</span> tests automatizados.</li>
+            </ul>
+          </div>
+
+          <figure class="frame bento__a" data-reveal>
+            <div class="frame__core">
+              <img src="assets/nomina/detalle-colaborador.webp" width="1600" height="960" loading="lazy" decoding="async" alt="Detalle de un colaborador con sus horas, tardanzas y novedades">
+            </div>
+          </figure>
+          <figure class="frame bento__b" data-reveal>
+            <div class="frame__core">
+              <img src="assets/nomina/estadisticas.webp" width="1600" height="960" loading="lazy" decoding="async" alt="Estadísticas de horas y ausencias por sucursal">
+            </div>
+          </figure>
+
+          <figure class="frame bento__themes" data-reveal>
+            <div class="frame__core themes">
+              <img src="assets/nomina/design-system-light.webp" width="1440" height="900" loading="lazy" decoding="async" alt="Componentes de Pago de Nómina en tema claro">
+              <img src="assets/nomina/design-system-dark.webp" width="1440" height="900" loading="lazy" decoding="async" alt="Los mismos componentes en tema oscuro">
+            </div>
+            <figcaption>Tema claro y oscuro, con el mismo cuidado en los dos.</figcaption>
+          </figure>
         </div>
       </article>
 
-      <article class="card">
-        <div class="card-media card-media-placeholder">
-          <span class="placeholder-icon" aria-hidden="true">🍽️</span>
-        </div>
-        <div class="card-body">
-          <div class="card-top">
-            <h2>GastroPro</h2>
-            <span class="status status-dev">En desarrollo</span>
+      <!-- GastroPro -->
+      <article class="product product--gp" aria-labelledby="gp-title">
+        <div class="gp-panel" data-reveal>
+          <div class="gp-panel__core">
+            <picture>
+              <source srcset="assets/gastropro/kpis-dark.webp" media="(prefers-color-scheme: dark)">
+              <img src="assets/gastropro/kpis-light.webp" width="1400" height="247" loading="lazy" decoding="async" alt="Tarjetas de métricas del design system de GastroPro con datos de muestra">
+            </picture>
+            <picture>
+              <source srcset="assets/gastropro/tabla-dark.webp" media="(prefers-color-scheme: dark)">
+              <img src="assets/gastropro/tabla-light.webp" width="1400" height="439" loading="lazy" decoding="async" alt="Tabla de ventas con paginación del design system de GastroPro, con datos de muestra">
+            </picture>
           </div>
-          <p>Gestión para bares, cafés y restaurantes: salón, comandas, recetas con costo, stock, caja y facturación. En conjunto con otro desarrollador.</p>
-          <a class="card-link" href="https://gastropro.app" target="_blank" rel="noopener">Ver sitio →</a>
+          <p class="gp-panel__note">Componentes del design system público de GastroPro, con datos de muestra. No es una captura del producto en uso.</p>
+        </div>
+        <div class="product__copy" data-reveal>
+          <p class="status">En desarrollo, todavía sin clientes</p>
+          <h2 id="gp-title" class="product__title">GastroPro</h2>
+          <p class="product__lede">Para bares, cafés y restaurantes. Lo desarrollo en conjunto con otro desarrollador.</p>
+          <ul class="chips" aria-label="Módulos">
+            <li>Salón</li>
+            <li>Comandas</li>
+            <li>Recetas con costo</li>
+            <li>Stock</li>
+            <li>Caja</li>
+            <li>Facturación electrónica ARCA</li>
+            <li>Tienda online</li>
+          </ul>
+          <a class="btn btn--primary" href="https://gastropro.app" rel="noopener">
+            <span>Abrir GastroPro</span><span class="btn__icon" aria-hidden="true">↗</span>
+          </a>
         </div>
       </article>
+    </div>
 
+    <!-- COMO TRABAJO -->
+    <section class="process" id="como-trabajo" aria-labelledby="process-title">
+      <div class="process__head" data-reveal>
+        <p class="eyebrow">Cómo trabajo</p>
+        <h2 id="process-title" class="section-title">El producto completo, no solo la pantalla.</h2>
+        <p class="process__lede">Cada producto lo llevo de punta a punta. Esto es lo que entra siempre.</p>
+      </div>
+      <ol class="steps">
+        <li class="step" data-reveal>
+          <span class="step__n mono">01</span>
+          <h3>Base de datos</h3>
+          <p>Postgres en Supabase, con Row Level Security para que cada negocio vea solo lo suyo.</p>
+        </li>
+        <li class="step" data-reveal>
+          <span class="step__n mono">02</span>
+          <h3>Permisos por negocio</h3>
+          <p>Cada negocio con sus usuarios y permisos, pensado desde el primer día y no agregado después.</p>
+        </li>
+        <li class="step" data-reveal>
+          <span class="step__n mono">03</span>
+          <h3>Pagos y facturación</h3>
+          <p>Cobros y facturación electrónica con ARCA integrados en el flujo del negocio.</p>
+        </li>
+        <li class="step" data-reveal>
+          <span class="step__n mono">04</span>
+          <h3>Deploy</h3>
+          <p>Publicado en Cloudflare, listo para usar desde la computadora o el celular.</p>
+        </li>
+        <li class="step" data-reveal>
+          <span class="step__n mono">05</span>
+          <h3>Tests</h3>
+          <p>Pruebas de punta a punta con Playwright, para cambiar cosas sin miedo a romper otras.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta" aria-labelledby="cta-title">
+      <div class="cta__shell" data-reveal>
+        <div class="cta__core">
+          <h2 id="cta-title" class="cta__title">¿Tenés un proyecto para tu pyme?</h2>
+          <p class="cta__lede">Contame qué necesitás y lo charlamos. Si preferís, primero probá lo que ya está andando.</p>
+          <div class="cta__actions">
+            <a class="btn btn--primary btn--lg" href="mailto:ivanvalero1985@gmail.com">
+              <span>Escribime</span><span class="btn__icon" aria-hidden="true">↗</span>
+            </a>
+          </div>
+          <ul class="cta__links" aria-label="Probar los productos">
+            <li><a href="https://cotizataller.ivanvalero1985.workers.dev" rel="noopener">CotizaTaller</a></li>
+            <li><a href="https://normalizado-horas.ivanvalero1985.workers.dev" rel="noopener">Pago de Nómina</a></li>
+            <li><a href="https://gastropro.app" rel="noopener">GastroPro</a></li>
+          </ul>
+        </div>
+      </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="wrap">
-      <p>© 2026 Iván Valero</p>
-    </div>
+  <footer class="footer">
+    <p>© 2026 Iván Valero</p>
+    <ul>
+      <li><a href="https://github.com/ivanalexvalero" rel="noopener">GitHub</a></li>
+      <li><a href="mailto:ivanvalero1985@gmail.com">ivanvalero1985@gmail.com</a></li>
+    </ul>
   </footer>
 </body>
 </html>
