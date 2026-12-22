@@ -159,7 +159,7 @@
         <div class="bento">
           <figure class="frame bento__main" data-reveal>
             <div class="frame__core">
-              <img src="assets/nomina/liquidacion.webp" width="1600" height="960" loading="lazy" decoding="async" alt="Pantalla de liquidación del período con el resumen por colaborador">
+              <img src="assets/nomina/liquidacion.webp" width="1440" height="900" loading="lazy" decoding="async" alt="Liquidación del período con fichadas sin identificar y el cierre mensual, datos de demostración">
             </div>
           </figure>
 
@@ -174,19 +174,19 @@
 
           <figure class="frame bento__a" data-reveal>
             <div class="frame__core">
-              <img src="assets/nomina/detalle-colaborador.webp" width="1600" height="960" loading="lazy" decoding="async" alt="Detalle de un colaborador con sus horas, tardanzas y novedades">
+              <img src="assets/nomina/horarios.webp" width="1440" height="900" loading="lazy" decoding="async" alt="Horarios semanales por colaborador con francos y turnos, datos de demostración">
             </div>
           </figure>
           <figure class="frame bento__b" data-reveal>
             <div class="frame__core">
-              <img src="assets/nomina/estadisticas.webp" width="1600" height="960" loading="lazy" decoding="async" alt="Estadísticas de horas y ausencias por sucursal">
+              <img src="assets/nomina/relojes.webp" width="1440" height="900" loading="lazy" decoding="async" alt="Conexión de relojes biométricos por sucursal, datos de demostración">
             </div>
           </figure>
 
           <figure class="frame bento__themes" data-reveal>
             <div class="frame__core themes">
-              <img src="assets/nomina/design-system-light.webp" width="1440" height="900" loading="lazy" decoding="async" alt="Componentes de Pago de Nómina en tema claro">
-              <img src="assets/nomina/design-system-dark.webp" width="1440" height="900" loading="lazy" decoding="async" alt="Los mismos componentes en tema oscuro">
+              <img src="assets/nomina/tema-light.webp" width="1440" height="900" loading="lazy" decoding="async" alt="Liquidación en tema claro">
+              <img src="assets/nomina/tema-dark.webp" width="1440" height="900" loading="lazy" decoding="async" alt="La misma pantalla en tema oscuro">
             </div>
             <figcaption>Tema claro y oscuro, con el mismo cuidado en los dos.</figcaption>
           </figure>
@@ -194,36 +194,57 @@
       </article>
 
       <!-- GastroPro -->
-      <article class="product product--gp" aria-labelledby="gp-title">
-        <div class="gp-panel" data-reveal>
-          <div class="gp-panel__core">
-            <picture>
-              <source srcset="assets/gastropro/kpis-dark.webp" media="(prefers-color-scheme: dark)">
-              <img src="assets/gastropro/kpis-light.webp" width="1400" height="247" loading="lazy" decoding="async" alt="Tarjetas de métricas del design system de GastroPro con datos de muestra">
-            </picture>
-            <picture>
-              <source srcset="assets/gastropro/tabla-dark.webp" media="(prefers-color-scheme: dark)">
-              <img src="assets/gastropro/tabla-light.webp" width="1400" height="439" loading="lazy" decoding="async" alt="Tabla de ventas con paginación del design system de GastroPro, con datos de muestra">
-            </picture>
+      <article class="product product--bento" aria-labelledby="gp-title">
+        <header class="bento-head" data-reveal>
+          <div>
+            <p class="status">En desarrollo, todavía sin clientes</p>
+            <h2 id="gp-title" class="product__title">GastroPro</h2>
           </div>
-          <p class="gp-panel__note">Componentes del design system público de GastroPro, con datos de muestra. No es una captura del producto en uso.</p>
-        </div>
-        <div class="product__copy" data-reveal>
-          <p class="status">En desarrollo, todavía sin clientes</p>
-          <h2 id="gp-title" class="product__title">GastroPro</h2>
-          <p class="product__lede">Para bares, cafés y restaurantes. Lo desarrollo en conjunto con otro desarrollador.</p>
-          <ul class="chips" aria-label="Módulos">
-            <li>Salón</li>
-            <li>Comandas</li>
-            <li>Recetas con costo</li>
-            <li>Stock</li>
-            <li>Caja</li>
-            <li>Facturación electrónica ARCA</li>
-            <li>Tienda online</li>
-          </ul>
-          <a class="btn btn--primary" href="https://gastropro.app" rel="noopener">
-            <span>Abrir GastroPro</span><span class="btn__icon" aria-hidden="true">↗</span>
-          </a>
+          <div class="bento-head__text">
+            <p class="product__lede">Para bares, cafés y restaurantes. Lo desarrollo en conjunto con otro desarrollador.</p>
+            <a class="btn btn--primary" href="https://gastropro.app" rel="noopener">
+              <span>Abrir GastroPro</span><span class="btn__icon" aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </header>
+
+        <div class="bento">
+          <figure class="frame bento__main" data-reveal>
+            <div class="frame__core">
+              <img src="assets/gastropro/home.webp" width="1440" height="900" loading="lazy" decoding="async" alt="Panel de inicio de GastroPro con ventas del día y última venta, datos de demostración">
+            </div>
+          </figure>
+
+          <div class="bento__note" data-reveal>
+            <ul class="chips" aria-label="Módulos">
+              <li>Salón</li>
+              <li>Comandas</li>
+              <li>Recetas con costo</li>
+              <li>Stock</li>
+              <li>Caja</li>
+              <li>Facturación electrónica ARCA</li>
+              <li>Tienda online</li>
+            </ul>
+          </div>
+
+          <figure class="frame bento__a" data-reveal>
+            <div class="frame__core">
+              <img src="assets/gastropro/salon.webp" width="1440" height="900" loading="lazy" decoding="async" alt="Mapa de mesas del salón con ocupación en vivo, datos de demostración">
+            </div>
+          </figure>
+          <figure class="frame bento__b" data-reveal>
+            <div class="frame__core">
+              <img src="assets/gastropro/comanda.webp" width="1440" height="900" loading="lazy" decoding="async" alt="Comanda de cocina con el estado de cada ítem del pedido, datos de demostración">
+            </div>
+          </figure>
+
+          <figure class="frame bento__themes" data-reveal>
+            <div class="frame__core themes">
+              <img src="assets/gastropro/caja.webp" width="1440" height="900" loading="lazy" decoding="async" alt="Caja con turno abierto, ventas y cierre, datos de demostración">
+              <img src="assets/gastropro/productos.webp" width="1440" height="900" loading="lazy" decoding="async" alt="Catálogo de productos con precio y estado, datos de demostración">
+            </div>
+            <figcaption>Caja con cierre de turno y catálogo de productos.</figcaption>
+          </figure>
         </div>
       </article>
     </div>
